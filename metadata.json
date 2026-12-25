@@ -1,0 +1,10 @@
+{
+  "name": "Bíblia Jovem Interativa",
+  "description": "Uma aplicação de estudo bíblico moderna projetada para jovens. Oferece explicações versículo a versículo, aplicações práticas para o dia a dia e um espaço para anotações pessoais, tudo com uma interface fácil de usar.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

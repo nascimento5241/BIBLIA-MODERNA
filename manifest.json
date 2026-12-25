@@ -1,0 +1,17 @@
+{
+  "short_name": "Bíblia Jovem",
+  "name": "Bíblia Jovem Interativa",
+  "description": "Uma aplicação de estudo bíblico moderna projetada para jovens. Oferece explicações versículo a versículo, aplicações práticas para o dia a dia e um espaço para anotações pessoais, tudo com uma interface fácil de usar.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='48' fill='%237c3aed'/%3E%3Cpath d='M60 54h33a15 15 0 0115 15v75a12 12 0 00-12-12H60V54zm72 0H99a15 15 0 00-15 15v75a12 12 0 0112-12h36V54z' fill='none' stroke='%23fff' stroke-width='10' stroke-linejoin='round'/%3E%3C/svg%3E",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512",
+      "purpose": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#7c3aed",
+  "background_color": "#f9fafb"
+}

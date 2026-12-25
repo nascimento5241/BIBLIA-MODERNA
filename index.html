@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237c3aed'/%3E%3Cpath d='M20 18h11a5 5 0 015 5v25a4 4 0 00-4-4H20V18zm24 0H33a5 5 0 00-5 5v25a4 4 0 014-4h12V18z' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bíblia Jovem Interativa</title>
+    <meta name="description" content="Uma aplicação de estudo bíblico moderna projetada para jovens. Oferece explicações versículo a versículo, aplicações práticas para o dia a dia e um espaço para anotações pessoais, tudo com uma interface fácil de usar." />
+    <meta property="og:title" content="Bíblia Jovem Interativa" />
+    <meta property="og:description" content="Uma aplicação de estudo bíblico moderna projetada para jovens. Oferece explicações versículo a versículo, aplicações práticas para o dia a dia e um espaço para anotações pessoais, tudo com uma interface fácil de usar." />
+    <meta property="og:type" content="website" />
+    <script>
+      tailwind = { config: { darkMode: 'class' } };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
+    <link rel="manifest" href="./manifest.json" />
+    <style>
+      body { font-family: 'Inter', sans-serif; }
+    </style>
+  </head>
+  <body class="bg-gray-50 dark:bg-gray-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator && location.protocol === 'https:') {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>
